@@ -32,5 +32,5 @@
     ],
     "@semantic-release/github"
   ],
-  "repositoryUrl": "https://github.com/starknet-io/types-js"
+  "repositoryUrl": "https://github.com/starknet-foundation/types-js"
 }

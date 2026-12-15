@@ -1,9 +1,9 @@
 <p align="center">
-  <img width='300' src="https://raw.githubusercontent.com/starknet-io/types-js/main/types%20js%20logo.png">
+  <img width='300' src="https://raw.githubusercontent.com/starknet-foundation/types-js/main/types%20js%20logo.png">
 </p>
 <p align="center">
-    <a href="https://github.com/starknet-io/types-js/actions/workflows/publish.yml">
-    <img src="https://github.com/starknet-io/types-js/actions/workflows/publish.yml/badge.svg">
+    <a href="https://github.com/starknet-foundation/types-js/actions/workflows/publish.yml">
+    <img src="https://github.com/starknet-foundation/types-js/actions/workflows/publish.yml/badge.svg">
   </a>
   <a href="https://www.npmjs.com/package/@starknet-io/types-js">
     <img src='https://img.shields.io/npm/v/%40starknet-io%2Ftypes-js' />
@@ -17,11 +17,11 @@
   <a href="https://www.npmjs.com/package/%40starknet-io%2Ftypes-js">
     <img src='https://img.shields.io/npm/dt/%40starknet-io%2Ftypes-js?color=blueviolet' />
   </a>
-  <a href="https://github.com/starknet-io/types-js/blob/main/LICENSE/">
+  <a href="https://github.com/starknet-foundation/types-js/blob/main/LICENSE/">
     <img src="https://img.shields.io/badge/license-MIT-black">
   </a>
-  <a href="https://github.com/starknet-io/%40starknet-io%2Ftypes-js/stargazers">
-    <img src='https://img.shields.io/github/stars/starknet-io/types-js?color=yellow' />
+  <a href="https://github.com/starknet-foundation/types-js/stargazers">
+    <img src='https://img.shields.io/github/stars/starknet-foundation/types-js?color=yellow' />
   </a>
   <a href="https://starkware.co/">
     <img src="https://img.shields.io/badge/powered_by-StarkWare-navy">
@@ -32,7 +32,7 @@
   <a href="https://www.drips.network/app/projects/github/starknet-io/starknet.js" target="_blank">
     <img src="https://www.drips.network/api/embed/project/https%3A%2F%2Fgithub.com%2Fstarknet-io%2Fstarknet.js/support.png?background=light&style=github&text=project&stat=none" alt="Support starknet.js on drips.network" height="20">
   </a>
-  <a href="https://github.com/starknet-io/types-js/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22">
+  <a href="https://github.com/starknet-foundation/types-js/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22">
     <img src="https://img.shields.io/badge/PRs-welcome-ff69b4.svg?style=flat-square">
   </a>
 </p>
@@ -100,16 +100,16 @@ import type { SomeWalletApiType } from '@starknet-io/types-js';
 import { WALLET_API } from '@starknet-io/types-js';
 ```
 
-#### SNIPs [StarkNet Improvement Proposals](https://github.com/starknet-io/SNIPs/blob/main/SNIPS/snip-1.md)
+#### SNIPs [StarkNet Improvement Proposals](https://github.com/starknet-foundation/SNIPs/blob/main/SNIPS/snip-1.md)
 
-- [SNIP-12 Hashing and signing typed structured data](https://github.com/starknet-io/SNIPs/blob/main/SNIPS/snip-12.md) - [/src/wallet-api/typedData.ts](https://github.com/starknet-io/types-js/blob/main/src/wallet-api/typedData.ts)
+- [SNIP-12 Hashing and signing typed structured data](https://github.com/starknet-foundation/SNIPs/blob/main/SNIPS/snip-12.md) - [/src/wallet-api/typedData.ts](https://github.com/starknet-foundation/types-js/blob/main/src/wallet-api/typedData.ts)
 
 ```ts
 // type import
 import type { TypedData } from '@starknet-io/types-js';
 ```
 
-- [SNIP-29 Applicative paymaster API standard](https://github.com/starknet-io/SNIPs/blob/main/SNIPS/snip-29.md)
+- [SNIP-29 Applicative paymaster API standard](https://github.com/starknet-foundation/SNIPs/blob/main/SNIPS/snip-29.md)
 
 ```ts
 // namespace import
