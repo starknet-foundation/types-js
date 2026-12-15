@@ -4,13 +4,13 @@
   "author": "Toni Tabak <tabaktoni@gmail.com>",
   "repository": {
     "type": "git",
-    "url": "https://github.com/starknet-io/types-js.git"
+    "url": "https://github.com/starknet-foundation/types-js.git"
   },
   "bugs": {
-    "url": "https://github.com/starknet-io/types-js/issues"
+    "url": "https://github.com/starknet-foundation/types-js/issues"
   },
   "description": "Shared TypeScript definitions for Starknet projects",
-  "homepage": "https://github.com/starknet-io/types-js",
+  "homepage": "https://github.com/starknet-foundation/types-js",
   "keywords": [
     "starknet",
     "starkware",
